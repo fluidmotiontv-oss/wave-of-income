@@ -1,0 +1,6 @@
+{
+  "name": "Fluid Motion TV — Wave of Income",
+  "description": "Sovereign digital publishing, 432Hz/528Hz harmonic audio, and curated spatial assets from the Fluid Motion TV and Dragon 9 ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
